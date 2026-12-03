@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.*
+*.mp4
+*.webm
+.idea/workspace.xml
+.idea/shelf/
+.idea/httpRequests/
+.idea/dataSources/
+.idea/dictionaries/
+coverage
+.DS_Store
+Thumbs.db

@@ -1,0 +1,99 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0b0f17;
+  --bg-card: #131a26;
+  --bg-raised: #1a2233;
+  --border-hairline: rgba(238, 242, 248, 0.08);
+  --border-strong: rgba(238, 242, 248, 0.14);
+  --text-primary: #eef2f8;
+  --text-secondary: #9faac0;
+  --text-muted: #6e7b94;
+  --accent-sky: #38bdf8;
+  --accent-amber: #f59e0b;
+  --semantic-positive: #4cc38a;
+  --semantic-negative: #e5484d;
+  --ease-tactical: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-mono-tabular {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-hairline);
+  border-radius: 12px;
+}
+
+.surface-raised {
+  background-color: var(--bg-raised);
+  border: 1px solid var(--border-hairline);
+  border-radius: 8px;
+}
+
+.keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 4px;
+  background-color: #0b0f17;
+  border: 1px solid var(--border-strong);
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 11px;
+  line-height: 1;
+  color: var(--text-secondary);
+}
+
+/* Custom clean range scrubber */
+input[type="range"].tactical-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].tactical-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 3px;
+  background: #1a2233;
+  border: 1px solid rgba(238, 242, 248, 0.1);
+}
+
+input[type="range"].tactical-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: #eef2f8;
+  border: 1px solid #38bdf8;
+  margin-top: -5px;
+  transition: transform 140ms var(--ease-tactical);
+}
+
+input[type="range"].tactical-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"].tactical-slider:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
